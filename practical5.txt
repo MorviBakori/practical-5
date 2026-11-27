@@ -1,0 +1,15 @@
+Changes made in the original code
+
+
+No.	Original code	                Modified code
+
+1	Basic hospital design	        Modern hospital design
+2	CSS inside HTML           	Separate CSS file
+3	Basic background	        Gradient header and light background
+4	Simple form layout	        Organized two-column layout
+5	Basic input fields	        Improved input styling
+6	Basic error messages	        Clear red error messages
+7	Simple password checking	Improved password strength meter
+8	Basic buttons	                Improved buttons with hover effects
+9	Basic layout	                Mobile-friendly responsive design
+10	Basic success message	        Improved success and failure messages

@@ -1,0 +1,286 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #e0e7ff, #fce7f3);
+    margin: 0;
+    padding: 30px 15px;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #163452, #2875a8);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    margin: 8px 0 0;
+}
+
+/* Main container */
+main {
+    width: 90%;
+    max-width: 950px;
+    margin: 25px auto;
+}
+
+.intro {
+    background: #e0effb;
+    padding: 18px;
+    border-left: 5px solid #2875a8;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.intro h2 {
+    margin-top: 0;
+    color: #163452;
+}
+
+/* Form card */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+    color: #163452;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Grid layout */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.field {
+    min-width: 0;
+}
+
+.field.full {
+    grid-column: 1 / -1;
+}
+
+label,
+legend {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+/* Input fields */
+input:not([type="radio"]):not([type="checkbox"]),
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #b8c7d6;
+    border-radius: 7px;
+    font-size: 14px;
+    background: white;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #71acd8;
+    border-color: #2875a8;
+}
+
+textarea {
+    height: 85px;
+    resize: vertical;
+}
+
+/* Radio buttons */
+fieldset {
+    border: 1px solid #b8c7d6;
+    border-radius: 7px;
+    padding: 12px;
+}
+
+fieldset label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-right: 12px;
+    font-weight: normal;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+/* Error messages */
+.error {
+    display: block;
+    color: #c62828;
+    font-size: 12px;
+    min-height: 17px;
+    margin-top: 4px;
+    font-weight: bold;
+}
+
+.invalid input:not([type="radio"]):not([type="checkbox"]),
+.invalid select,
+.invalid textarea,
+.invalid fieldset {
+    border-color: #c62828;
+}
+
+/* Help text */
+.help {
+    color: #667788;
+    font-size: 12px;
+}
+
+/* Password strength */
+.meter {
+    width: 100%;
+    height: 9px;
+    background: #dce3eb;
+    border-radius: 10px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+#strengthFill {
+    width: 0;
+    height: 100%;
+    background: red;
+    transition: width 0.3s;
+}
+
+.pw-rules {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 7px;
+}
+
+.pw-rules span {
+    font-size: 11px;
+    color: #777;
+}
+
+.pw-rules span.ok {
+    color: green;
+    font-weight: bold;
+}
+
+/* Checkbox */
+.check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    background: #21699b;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 11px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 5px 5px 5px 0;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #16466d;
+    transform: translateY(-1px);
+}
+
+button.reset {
+    background: #697887;
+}
+
+button.reset:hover {
+    background: #465463;
+}
+
+/* Result message */
+.message {
+    background: #edf2f7;
+    padding: 13px;
+    margin-top: 15px;
+    border-radius: 7px;
+    border: 1px solid #d3dce5;
+    overflow-wrap: anywhere;
+}
+
+.message.success {
+    background: #e6f5e9;
+    color: #216333;
+    border-color: #9bd0a5;
+}
+
+.message.failure {
+    background: #fff0f0;
+    color: #a52222;
+    border-color: #e5aaaa;
+}
+
+/* Footer */
+footer {
+    background: #163452;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 13px;
+}
+
+/* Mobile responsive design */
+@media (max-width: 650px) {
+
+    main {
+        width: 94%;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .field.full {
+        grid-column: auto;
+    }
+
+    .card {
+        padding: 17px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}

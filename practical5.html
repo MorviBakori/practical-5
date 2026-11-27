@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CityCare Hospital - Patient Registration</title>
+    <link rel="stylesheet" href="practical5.css">
+</head>
+<body>
+
+<header>
+    <h1>CityCare Hospital</h1>
+    <p>Patient Registration Form</p>
+</header>
+
+<main>
+    <div class="intro">
+        <h2>Welcome to CityCare Hospital</h2>
+        <p>Please fill in the details carefully to register for an appointment.</p>
+    </div>
+
+    <section class="card">
+        <h2>Patient Details</h2>
+
+        <form id="patientForm" novalidate>
+
+            <div class="grid">
+
+                <div class="field" data-field="patientName">
+                    <label for="patientName">Full Name *</label>
+                    <input type="text" id="patientName" placeholder="Enter your full name" maxlength="50" required>
+                    <small class="error" id="patientNameError"></small>
+                </div>
+
+                <div class="field" data-field="email">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" placeholder="Enter your email" maxlength="100" required>
+                    <small class="error" id="emailError"></small>
+                </div>
+
+                <div class="field" data-field="mobile">
+                    <label for="mobile">Mobile Number *</label>
+                    <input type="tel" id="mobile" placeholder="10 digit mobile number" maxlength="10" required>
+                    <small class="error" id="mobileError"></small>
+                </div>
+
+                <div class="field" data-field="dob">
+                    <label for="dob">Date of Birth *</label>
+                    <input type="date" id="dob" required>
+                    <small class="error" id="dobError"></small>
+                </div>
+
+                <div class="field" data-field="gender">
+                    <fieldset>
+                        <legend>Gender *</legend>
+                        <label><input type="radio" name="gender" value="Female"> Female</label>
+                        <label><input type="radio" name="gender" value="Male"> Male</label>
+                        <label><input type="radio" name="gender" value="Other"> Other</label>
+                    </fieldset>
+                    <small class="error" id="genderError"></small>
+                </div>
+
+                <div class="field" data-field="department">
+                    <label for="department">Department *</label>
+                    <select id="department" required>
+                        <option value="">Select Department</option>
+                        <option>General Medicine</option>
+                        <option>Dermatology</option>
+                        <option>Orthopaedics</option>
+                        <option>Pediatrics</option>
+                    </select>
+                    <small class="error" id="departmentError"></small>
+                </div>
+
+                <div class="field" data-field="appointmentDate">
+                    <label for="appointmentDate">Appointment Date *</label>
+                    <input type="date" id="appointmentDate" required>
+                    <small class="error" id="appointmentDateError"></small>
+                </div>
+
+                <div class="field">
+                    <label for="bloodGroup">Blood Group</label>
+                    <select id="bloodGroup">
+                        <option value="">Select Blood Group</option>
+                        <option>A+</option>
+                        <option>A-</option>
+                        <option>B+</option>
+                        <option>B-</option>
+                        <option>AB+</option>
+                        <option>AB-</option>
+                        <option>O+</option>
+                        <option>O-</option>
+                    </select>
+                </div>
+
+                <div class="field full">
+                    <label for="symptoms">Symptoms / Notes</label>
+                    <textarea id="symptoms" maxlength="200" placeholder="Enter your symptoms or reason for appointment"></textarea>
+                    <small class="help">Maximum 200 characters.</small>
+                </div>
+
+                <div class="field" data-field="password">
+                    <label for="password">Create Password *</label>
+                    <input type="password" id="password" placeholder="Enter password" required>
+
+                    <div class="meter">
+                        <div id="strengthFill"></div>
+                    </div>
+
+                    <small id="strengthText">Password strength: Not entered</small>
+
+                    <div class="pw-rules">
+                        <span id="ruleLength">8–30 characters</span>
+                        <span id="ruleLower">Lowercase</span>
+                        <span id="ruleUpper">Uppercase</span>
+                        <span id="ruleDigit">Number</span>
+                        <span id="ruleSpecial">Symbol</span>
+                    </div>
+
+                    <small class="error" id="passwordError"></small>
+                </div>
+
+                <div class="field" data-field="confirmPassword">
+                    <label for="confirmPassword">Confirm Password *</label>
+                    <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+                    <small class="error" id="confirmPasswordError"></small>
+                </div>
+
+                <div class="field full" data-field="document">
+                    <label for="document">Upload Medical Document</label>
+                    <input type="file" id="document" accept=".pdf,.jpg,.jpeg,.png">
+                    <small class="help">Only PDF, JPG and PNG files up to 2 MB.</small>
+                    <small class="error" id="documentError"></small>
+                </div>
+
+                <div class="field full" data-field="consent">
+                    <label class="check">
+                        <input type="checkbox" id="consent">
+                        I confirm that the information entered is correct. *
+                    </label>
+                    <small class="error" id="consentError"></small>
+                </div>
+
+            </div>
+
+            <div class="buttons">
+                <button type="submit">Submit Registration</button>
+                <button type="reset" class="reset">Clear Form</button>
+            </div>
+
+            <div id="formResult" class="message" role="status">
+                Please fill in all required details.
+            </div>
+
+            <p class="help">
+                * Required fields. This is an educational demonstration.
+                No information is uploaded or saved.
+            </p>
+
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>CityCare Hospital | Patient Registration Practical 5</p>
+</footer>
+
+<script src="practical5.js"></script>
+</body>
+</html>
